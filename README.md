@@ -16,4 +16,4 @@ Building a Power BI report on the same ITSM dataset: star schema, DAX SLA measur
 Chess, cycling, rock music and a good thriller.
 
 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/hecjapizano) · [Portfolio] (hecjapizano.github.io)
+[LinkedIn](https://www.linkedin.com/in/hecjapizano) · [Portfolio](https://hecjapizano.github.io)
